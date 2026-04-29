@@ -1,0 +1,32 @@
+# Env / secrets
+.env
+.env.local
+.env.*.local
+supabase/.env
+supabase/.env.local
+supabase/functions/.env
+
+# Supabase CLI local state
+supabase/.branches
+supabase/.temp
+supabase/seed.sql.bak
+
+# Node / Next (Phase 2)
+node_modules
+.next
+dist
+out
+.vercel
+
+# Deno
+.deno
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs / scratch
+*.log
+/tmp
+*.tmp.json
+/scratch
